@@ -2,12 +2,12 @@
 
 
 
-|             Nombres             |             Correo             |      Contacto      |
-|---------------------------------|--------------------------------|--------------------|
-|   Rodrigo Serrano               |  rodrigoserranov40@gmail.com   |    313 530 1101    |
-|   Jacob Valenzuela Giraldo      |    goldarmony8776@gmail.com    |    311 403 9413    |
-|   Juan José López Pineda        |     juanjolopin@gmail.com      |    313 415 2020    | 
-|    Simón Gallego                |     simon.23051997@gmail.com   |    3217085550      |
+|             Nombres             |             Correo             |      Contacto      |         Cargo           |
+|---------------------------------|--------------------------------|--------------------|-------------------------|
+|   Rodrigo Serrano               |  rodrigoserranov40@gmail.com   |    313 530 1101    | Desarrollador Frontend  |
+|   Jacob Valenzuela Giraldo      |    goldarmony8776@gmail.com    |    311 403 9413    | Desarrollador Frontend  |
+|   Juan José López Pineda        |     juanjolopin@gmail.com      |    313 415 2020    | Desarrollador Backend   |
+|    Simón Gallego                |     simon.23051997@gmail.com   |    3217085550      | Desarrollador Backend   |
 
 # Licencias del proyecto
 
