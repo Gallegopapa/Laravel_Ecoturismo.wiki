@@ -6,7 +6,7 @@
 - PHP
 - Laravel
 
-# clonación del repositorio
+# Clonación del repositorio
 ## Para iniciar el proyecto:
 
 ### Primera vez (Instalación)
