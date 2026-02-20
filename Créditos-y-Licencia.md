@@ -7,7 +7,7 @@
 |   Rodrigo Serrano               |  rodrigoserranov40@gmail.com   |    313 530 1101    | Desarrollador Frontend  |
 |   Jacob Valenzuela Giraldo      |    goldarmony8776@gmail.com    |    311 403 9413    | Desarrollador Frontend  |
 |   Juan José López Pineda        |     juanjolopin@gmail.com      |    313 415 2020    | Desarrollador Backend   |
-|    Simón Gallego                |     simon.23051997@gmail.com   |    3217085550      | Desarrollador Backend   |
+|    Simón Gallego                |     simon.23051997@gmail.com   |    321 708 5550    | Desarrollador Backend   |
 
 # Licencias del proyecto
 
