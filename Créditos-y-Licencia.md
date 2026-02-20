@@ -11,19 +11,6 @@
 
 # Licencias del proyecto
 
-### Licencia principal
-El proyecto Conexión Eco Risaralda se distribuye bajo la licencia MIT (Massachusetts Institute of Technology License).
-
-Esta licencia permite:
-
-* Uso libre del software.
-
-* Modificación del código fuente.
-
-* Distribución del proyecto.
-
-* Uso comercial.
-
 Siempre que se conserve el aviso de derechos de autor y la licencia original.
 
 ### Licencias de dependencia
