@@ -1,6 +1,7 @@
 # Risaralda Ecoturismo
 <img width="1919" height="500" alt="image" src="https://github.com/user-attachments/assets/2f8be0af-cd73-48f0-98ef-b23449d985aa" />
 
+#README
 Plataforma web para la promoción y gestión de destinos ecoturísticos en Risaralda, Colombia. Desarrollada con Laravel 12 (Backend) y React 19 (Frontend).
 
 ##  Tabla de Contenidos
