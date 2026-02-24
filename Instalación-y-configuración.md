@@ -7,6 +7,7 @@
 - Laravel
 
 # Clonación del repositorio
+se copia el link del repositorio creado en git 
 ## Para iniciar el proyecto:
 
 ### Primera vez (Instalación)
