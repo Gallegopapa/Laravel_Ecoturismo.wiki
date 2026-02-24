@@ -57,7 +57,7 @@ Plataforma web para la promoción y gestión de destinos ecoturísticos en Risar
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <url-del-repositorio>
+git clone [<url-del-repositorio>](https://github.com/Juanjo200701/Laravel_Ecoturismo.git)
 cd Laravel_Ecoturismo
 ```
 
