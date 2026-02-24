@@ -49,3 +49,4 @@ Se utiliza una arquitectura de tipo API REST, donde:
 - React + Vite.
 
 # Mockup
+https://www.figma.com/design/TLG0FajuRaXjFL86KEsCxE/Untitled?node-id=0-1&m=dev&t=cZe8giUdNigxF6iR-1
