@@ -7,7 +7,7 @@
 - Laravel
 
 # Clonación del repositorio
-se copia el link del repositorio creado en git 
+se copia el link del repositorio creado en git el cual es: https://github.com/Juanjo200701/Laravel_Ecoturismo.git
 ## Para iniciar el proyecto:
 
 ### Primera vez (Instalación)
