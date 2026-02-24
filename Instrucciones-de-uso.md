@@ -1,7 +1,5 @@
 # Instrucciones para Usar React + Laravel
 
-## Todo está configurado y listo
-
 
 ## Archivos Creados/Modificados
 
