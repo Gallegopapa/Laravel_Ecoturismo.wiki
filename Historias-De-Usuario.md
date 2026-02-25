@@ -3,17 +3,17 @@
 | HU001 | Registro de Turistas| Responsable |
 |-------|------------------------------------------------------|-------------|
 |Elemento| Descripción | |
-| Usuario | Como usuario quiero registrarme, iniciar sesión y recuperar mi contraseña para acceder al sistema de forma segura. |
-| Criterios de Aceptación | - Registro con validación de datos y roles<br>- Inicio de sesión con redirección según rol<br>- Recuperación de contraseña vía correo institucional<br>- Mensajes de error claros y sesión persistente |
+| Usuario |	Como turista quiero poder registrarme en la página web y la app móvil para acceder a información personalizada. |
+| Criterios de Aceptación | -  Registro con validación de datos obligatorios<br>- Confirmación por correo electrónico<br>- Asignación de rol turista<br>- Mensajes de error claros |
 | Prototipo | Pantalla de inicio de sesión con campos de usuario y contraseña. |
 | Notas Técnicas | Validación de campos, integración con Laravel, recuperación con token por correo, interfaz responsive. |
 |criterio| Revisión | |
-| Independiente | No depende de otros módulos, puede implementarse de forma autónoma. |
-| Negociable | El diseño de la interfaz y flujo de autenticación pueden ajustarse según necesidades. |
-| Valiosa | Garantiza acceso seguro y personalizado, protegiendo la información. |
-| Estimable | El esfuerzo de desarrollo y pruebas puede calcularse en horas/sprints. |
-| Pequeña | Es lo suficientemente acotada para implementarse en un sprint. |
-| Comprobable | Validable mediante pruebas de registro, inicio de sesión y recuperación. |
+| Independiente |No depende de otros módulos, puede implementarse de forma autónoma. |
+| Negociable | Los campos del formulario pueden ajustarse según necesidades. |
+| Valiosa | Permite acceso personalizado a la plataforma. |
+| Estimable | El esfuerzo de desarrollo puede calcularse en horas/sprints. |
+| Pequeña | Puede implementarse en un sprint. |
+| Comprobable | Validable mediante pruebas de registro exitoso y validaciones de error. |
 
 ---
 
