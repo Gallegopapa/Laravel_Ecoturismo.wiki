@@ -1,6 +1,6 @@
 # HU001  Registro de Turistas
 
-| HU001 | Visualización de Sitios Turísticos| Responsable |
+| HU001 | Registro de Turistas| Responsable |
 |-------|------------------------------------------------------|-------------|
 |Elemento| Descripción | |
 | Usuario |	Como turista quiero poder registrarme en la página web y la app móvil para acceder a información personalizada. |
@@ -18,7 +18,8 @@
 ---
 
 # HU002  Visualización de Sitios Turísticos
-| HU002 | Registro de Turistas| Responsable |
+
+| HU002 | Visualización de Sitios Turísticos| Responsable |
 |-------|------------------------------------------------------|-------------|
 |Elemento| Descripción | |
 | Usuario | Como usuario quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. |
@@ -32,6 +33,159 @@
 | Estimable | El esfuerzo puede calcularse en horas/sprints. |
 | Pequeña | Puede desarrollarse en un sprint. |
 | Comprobable | Validable verificando que los datos se muestren correctamente. |
+
+---
+
+# HU003 Filtro por Categoría
+
+| HU003 | Filtro por Categoría| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco. |
+| Criterios de Aceptación | - Filtro funcional por categorías<br>- Actualización dinámica del listado<br>- Posibilidad de combinar filtros |
+| Prototipo | Menú desplegable o botones de categorías visibles sobre el listado. |
+| Notas Técnicas | Implementación de filtros en consultas backend con Laravel y parámetros dinámicos. |
+|criterio| Revisión | |
+| Independiente |No depende de otros módulos.	 |
+| Negociable | Se pueden agregar o modificar categorías. |
+| Valiosa |Mejora la experiencia de navegación del usuario. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | Puede implementarse en un sprint.	 |
+| Comprobable | Validable aplicando filtros y verificando resultados correctos. |
+
+---
+
+# HU004 Opciones de Inicio de Sesión
+
+| HU004 | Opciones de Inicio de Sesión| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder escoger si deseo iniciar sesión como invitado o registrarme. |
+| Criterios de Aceptación | -  Opción de acceso como invitado<br>- Opción visible de registro<br>- Restricción de funciones para invitados |
+| Prototipo | Pantalla inicial con botones “Ingresar como invitado” y “Registrarse”. |
+| Notas Técnicas | Control de roles y permisos mediante middleware en Laravel.	|
+|criterio| Revisión | |
+| Independiente |Puede implementarse sin depender de otros módulos. |
+| Negociable | El flujo puede modificarse según necesidades. |
+| Valiosa |Facilita el acceso rápido al sistema. |
+| Estimable | Puede calcularse en horas/sprints. |
+| Pequeña | Implementable en un sprint. |
+| Comprobable | Validable probando ambos tipos de acceso. |
+
+---
+
+# HU005 Contactar Administradores
+
+| HU005 | Contactar Administradores| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder contactar a los administradores de la página o dejar un mensaje tanto en la página como por redes sociales. |
+| Criterios de Aceptación | -  Formulario de contacto funcional<br>- Validación de campos obligatorios<br>- Envío exitoso del mensaje <br>- Enlaces visibles a redes sociales |
+| Prototipo | Formulario con campos de nombre, correo y mensaje, junto a íconos de redes sociales. |
+| Notas Técnicas | Integración con servicio de correo SMTP, validaciones backend en Laravel. |
+|criterio| Revisión | |
+| Independiente |No depende de otros módulos.	 |
+| Negociable | El medio de contacto puede ajustarse. |
+| Valiosa |Mejora la comunicación entre usuarios y administradores. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | Puede implementarse en un sprint. |
+| Comprobable | Validable mediante prueba de envío de mensaje. |
+
+---
+
+# HU006 Detalle del Sitio Turístico
+
+| HU006 | Detalle del Sitio Turístico| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder ver la información detallada de un sitio ecoturístico (tarifas) para planificar mejor mi experiencia. |
+| Criterios de Aceptación | -  Visualización de información completa<br>- Ubicación visible<br>- Galería de imágenes disponible |
+| Prototipo | Página individual del sitio con descripción ampliada y galería. |
+| Notas Técnicas | Consulta por ID desde base de datos con Laravel. |
+|criterio| Revisión | |
+| Independiente |Depende del módulo de visualización de sitios. |
+| Negociable | Se pueden agregar más datos informativos. |
+| Valiosa |Permite planificar mejor la visita. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | Puede desarrollarse en un sprint. |
+| Comprobable | Validable verificando que los datos se carguen correctamente. |
+
+---
+
+# HU007 Calificación y Comentarios
+
+| HU007 | Calificación y Comentarios| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como turista quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité para ayudar a otros usuarios a tomar decisiones. |
+| Criterios de Aceptación | -  Sistema de calificación por estrellas<br>- Campo para comentarios<br>- Solo usuarios registrados pueden comentar |
+| Prototipo | Sección de comentarios debajo del detalle del sitio. |
+| Notas Técnicas | Relación usuario-sitio en base de datos, validación de sesión activa. |
+|criterio| Revisión | |
+| Independiente |Depende del registro de usuarios. |
+| Negociable | Puede limitarse número de comentarios. |
+| Valiosa |Fomenta la interacción y confianza. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | Implementable en un sprint. |
+| Comprobable | Validable publicando y visualizando comentarios. |
+
+---
+
+# HU008 Ver Otros Servicios
+
+| HU008 | Ver Otros Servicios| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como turista quiero conocer opciones de hospedaje y restaurantes cercanos a mi ubicación deseada, incluyendo sus tarifas correspondientes. |
+| Criterios de Aceptación | -   Listado de hospedajes y restaurantes<br>- - Visualización de tarifas
+<br>- Ubicación visible |
+| Prototipo | Sección adicional con tarjetas de servicios cercanos. |
+| Notas Técnicas | Base de datos relacional y posible integración con mapas. |
+|criterio| Revisión | |
+| Independiente |Puede desarrollarse como módulo adicional. |
+| Negociable | Puede integrarse con servicios externos. |
+| Valiosa |Amplía la información turística disponible. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | Puede dividirse en subtareas. |
+| Comprobable | Validable mostrando servicios correctamente. |
+
+---
+
+# HU009 Registro de Usuarios
+
+| HU009 | Registro de Usuarios| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero registrarme para poder ver una mayor cantidad de lugares disponibles en la plataforma. |
+| Criterios de Aceptación | -   Acceso restringido a contenido adicional<br>- Validación de registro obligatorio |
+| Prototipo | Mensaje indicando necesidad de registro para acceder a más contenido. |
+| Notas Técnicas | Control de permisos por rol en Laravel. |
+|criterio| Revisión | |
+| Independiente |Depende del módulo de autenticación. |
+| Negociable | Puede ampliarse a membresías. |
+| Valiosa |Incentiva el registro en la plataforma. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | 	Implementable en un sprint. |
+| Comprobable | Validable restringiendo contenido a invitados. |
+
+---
+
+#HU010 Guardar como Favoritos
+
+| HU010 | Guardar como Favoritos| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder guardar algunos de los sitios turísticos como favoritos y así encontrarlos más fácilmente. |
+| Criterios de Aceptación | -   Botón de guardar visible<br>- Lista de favoritos accesible <br>- Persistencia en base de datos|
+| Prototipo | Ícono de corazón o botón “Guardar”. |
+| Notas Técnicas | Tabla intermedia usuario-sitio en base de datos. |
+|criterio| Revisión | |
+| Independiente |Depende de autenticación.	 |
+| Negociable | Puede agregarse opción de eliminar favoritos. |
+| Valiosa |Mejora experiencia personalizada. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | 	Implementable en un sprint. |
+| Comprobable | Validable guardando y consultando favoritos. |
 
 |    ID     |     NOMBRE          |                    RESUMEN              |                  RESPONSABLE                                                                                  |
 |-----------|---------------------|------------------------------------------|-------------------------------------------------------------------------|
