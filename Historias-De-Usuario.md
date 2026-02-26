@@ -1,6 +1,6 @@
 # HU001  Registro de Turistas
 
-| HU001 | Registro de Turistas| Responsable |
+| HU001 | Visualización de Sitios Turísticos| Responsable |
 |-------|------------------------------------------------------|-------------|
 |Elemento| Descripción | |
 | Usuario |	Como turista quiero poder registrarme en la página web y la app móvil para acceder a información personalizada. |
@@ -16,6 +16,22 @@
 | Comprobable | Validable mediante pruebas de registro exitoso y validaciones de error. |
 
 ---
+
+# HU002  Visualización de Sitios Turísticos
+| HU002 | Registro de Turistas| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. |
+| Criterios de Aceptación | - Listado visible con imagen, nombre y descripción<br>- Información cargada desde base de datos<br>- Diseño adaptable a dispositivos móviles |
+| Prototipo | Vista tipo tarjetas con imagen, nombre, descripción corta y botón “Ver más”. |
+| Notas Técnicas | Consulta a base de datos mediante Laravel, paginación de resultados, API REST. |
+|criterio| Revisión | |
+| Independiente |Puede funcionar sin necesidad de registro obligatorio.	 |
+| Negociable | El diseño visual puede modificarse. |
+| Valiosa |Permite explorar y seleccionar destinos turísticos. |
+| Estimable | El esfuerzo puede calcularse en horas/sprints. |
+| Pequeña | Puede desarrollarse en un sprint. |
+| Comprobable | Validable verificando que los datos se muestren correctamente. |
 
 |    ID     |     NOMBRE          |                    RESUMEN              |                  RESPONSABLE                                                                                  |
 |-----------|---------------------|------------------------------------------|-------------------------------------------------------------------------|
