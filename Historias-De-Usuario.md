@@ -170,7 +170,7 @@
 
 ---
 
-#HU010 Guardar como Favoritos
+# HU010 Guardar como Favoritos
 
 | HU010 | Guardar como Favoritos| Responsable |
 |-------|------------------------------------------------------|-------------|
