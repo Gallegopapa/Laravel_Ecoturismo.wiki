@@ -187,6 +187,140 @@
 | Pequeña | 	Implementable en un sprint. |
 | Comprobable | Validable guardando y consultando favoritos. |
 
+---
+
+# HU011 Compartir Sitios en Redes Sociales
+
+| HU011 |	Compartir Sitios en Redes Sociales | Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder compartir información de los sitios ecoturísticos directamente en mis redes sociales para invitar a otros a conocerlos. |
+| Criterios de Aceptación | - Botón de compartir visible<br>- Redirección correcta a red social seleccionada<br> |
+| Prototipo | Botones de redes sociales en el detalle del sitio. |
+| Notas Técnicas |Integración con API de compartición de redes sociales. |
+|criterio| Revisión | |
+| Independiente |Puede desarrollarse como módulo adicional. |
+| Negociable | Puede ampliarse a más redes sociales. |
+| Valiosa | Aumenta la visibilidad de la plataforma. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | Implementable en un sprint.	 |
+| Comprobable | Validable probando compartición exitosa.  |
+
+---
+# HU012 Notificaciones Personalizadas
+
+| HU012 | Notificaciones Personalizadas | Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | 	Como usuario registrado quiero recibir notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado. |
+| Criterios de Aceptación | - Notificaciones visibles en la cuenta del usuario<br>- Envío opcional por correo<br> |
+| Prototipo | Ícono de campana con listado de notificaciones. |
+| Notas Técnicas | Sistema de notificaciones en Laravel.|
+|criterio| Revisión | |
+| Independiente |Depende del registro de usuarios. |
+| Negociable | Puede ajustarse la frecuencia de envío. |
+| Valiosa | Mantiene informado al usuario. |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | Puede desarrollarse en un sprint.	 |
+| Comprobable | Validable recibiendo notificaciones de prueba.  |
+
+---
+
+# HU013 Multiplataforma (Web y Móvil)
+
+| HU013 | Multiplataforma (Web y Móvil) | Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad. |
+| Criterios de Aceptación | - Plataforma funcional en web y móvil<br>- Diseño responsive<br> |
+| Prototipo |Vista adaptable a distintos tamaños de pantalla. |
+| Notas Técnicas | API centralizada y diseño responsive con framework frontend.|
+|criterio| Revisión | |
+| Independiente |Puede implementarse progresivamente.	 |
+| Negociable | Puede priorizarse una plataforma primero. |
+| Valiosa | Mejora accesibilidad y alcance. |
+| Estimable | Estimable en sprints. |
+| Pequeña | 	Puede dividirse en fases.	 |
+| Comprobable | Validable probando en distintos dispositivos.  |
+
+---
+
+# HU014  Accesibilidad e Inclusión
+
+| HU014 |  Accesibilidad e Inclusión| Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como usuario con discapacidad quiero que la plataforma sea accesible y fácil de navegar para poder informarme y disfrutar de los sitios ecoturísticos.|
+| Criterios de Aceptación | - Compatibilidad con lectores de pantalla<br>- Uso de etiquetas ARIA<br>- Contraste adecuado de colores<br> |
+| Prototipo |Interfaz accesible con navegación clara.	 |
+| Notas Técnicas | Implementación de buenas prácticas de accesibilidad web (WCAG).|
+|criterio| Revisión | |
+| Independiente | Puede integrarse progresivamente.	 |
+| Negociable | Puede ampliarse a más estándares. |
+| Valiosa | Promueve inclusión digital.	 |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | 	Puede implementarse por mejoras incrementales.		 |
+| Comprobable | Validable mediante pruebas de accesibilidad.	  |
+
+---
+
+# HU015 Estadísticas de Visitas
+
+| HU015 |  Estadísticas de Visitas | Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario | Como administrador quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.|
+| Criterios de Aceptación | - Visualización de métricas<br>- Gráficas de sitios más visitados<br> |
+| Prototipo |Panel con gráficas y datos estadísticos.	 |
+| Notas Técnicas | Consultas agregadas en base de datos y librería de gráficos.|
+|criterio| Revisión | |
+| Independiente | Depende del módulo de administración.	 |
+| Negociable | Se pueden agregar más métricas. |
+| Valiosa | Apoya la toma de decisiones estratégicas.	 |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | 	Puede dividirse en fases.		 |
+| Comprobable | Validable generando reportes correctos.	  |
+
+---
+# HU016 Panel de Administración (CRUD)
+
+| HU016 |  Panel de Administración (CRUD) | Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario |	Como administrador quiero poder gestionar los sitios ecoturísticos desde un panel administrativo para crear, editar, eliminar y visualizar lugares de forma eficiente.|
+| Criterios de Aceptación | - Funcionalidades de crear, editar y eliminar<br>- Control de acceso por rol administrador<br> |
+| Prototipo |Dashboard administrativo con listado y botones CRUD.	 |
+| Notas Técnicas | Implementación CRUD en Laravel con control de permisos.	|
+|criterio| Revisión | |
+| Independiente | Depende del sistema de autenticación.	 |
+| Negociable | 	Puede ampliarse con más funciones. |
+| Valiosa | 	Permite gestión eficiente del contenido.	 |
+| Estimable | Estimable en horas/sprints. |
+| Pequeña | 	Puede dividirse en módulos.		 |
+| Comprobable | Validable creando, editando y eliminando registros.	  |
+
+---
+
+# HU017 Agendamiento de Visitas o Reservas
+
+| HU017 | Agendamiento de Visitas o Reservas | Responsable |
+|-------|------------------------------------------------------|-------------|
+|Elemento| Descripción | |
+| Usuario |	Como usuario quiero poder agendar una visita o un hospedaje en los sitios ecoturísticos disponibles para planificar mejor mi viaje.|
+| Criterios de Aceptación |- Formulario de reserva funcional<br>- Confirmación de reserva<br>- Registro en base de datos<br> |
+| Prototipo | Formulario con fecha, número de personas y botón de confirmar.	 |
+| Notas Técnicas | Integración con base de datos y envío de confirmación por correo.|
+|criterio| Revisión | |
+| Independiente |Depende del módulo de detalle de sitio. |
+| Negociable | Puede integrarse con sistema de pagos en el futuro. |
+| Valiosa | 	Facilita la planificación del viaje.	 |
+| Estimable | 	Estimable en horas/sprints. |
+| Pequeña | Puede desarrollarse en un sprint.		 |
+| Comprobable | Validable registrando reservas correctamente.	  |
+
+---
+
+
 |    ID     |     NOMBRE          |                    RESUMEN              |                  RESPONSABLE                                                                                  |
 |-----------|---------------------|------------------------------------------|-------------------------------------------------------------------------|
 | HU001    |Registro de turistas |Como turista, quiero poder registrarme en la página web y la app móvil para acceder a información personalizada. | Equipo de desarrollo
