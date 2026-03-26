@@ -38,7 +38,7 @@ Se utiliza una arquitectura de tipo API REST, donde:
 - Perfil.
 - Pie de pagina.
 - Menu de accesibilidad.
-- formularios.
+- Formularios.
 
 # Tecnologias y herramientas usadas
 
