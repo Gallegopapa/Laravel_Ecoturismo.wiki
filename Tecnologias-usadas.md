@@ -7,6 +7,6 @@ Este proyecto está construido con el siguiente stack tecnológico:
 - React: Librería para la construcción de la interfaz de usuario.
 - MySQL: Sistema de gestión de base de datos relacional.
 - Entorno de desarrollo
-- Servidor local: (XAMPP / Laragon / Docker, etc.)
+- Servidor local: (XAMPP / Laragon / Docker)
 - Node.js: Necesario para ejecutar React
 - Composer: Para gestionar dependencias de PHP
