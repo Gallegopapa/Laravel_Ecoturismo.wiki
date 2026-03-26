@@ -42,11 +42,11 @@ Se utiliza una arquitectura de tipo API REST, donde:
 
 # Tecnologias y herramientas usadas
 
-- MYQSL.
+- MYSQL.
 - GitHub.
-- Codigo visual.
+- VS Code.
 - Laravel.
 - React + Vite.
 
-# Mockup
+# Mockups
 https://www.figma.com/design/TLG0FajuRaXjFL86KEsCxE/Untitled?node-id=0-1&m=dev&t=cZe8giUdNigxF6iR-1
