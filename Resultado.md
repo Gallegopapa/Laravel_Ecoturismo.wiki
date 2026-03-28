@@ -1,15 +1,29 @@
-# Hipótesis
+# Hypothesis
 
-Si una página web de ecoturismo ofrece información clara, atractiva y enfocada en la sostenibilidad, entonces podrá influir positivamente en la decisión de los usuarios a optar por un turismo responsable, promoviendo así el respeto por el medio ambiente y las culturas locales.
+If an ecotourism website provides clear, engaging, and sustainability-focused information, then it can positively influence users' decisions to choose responsible tourism, thereby promoting respect for the environment and local cultures.
 
-# Pruebas realizadas
-las pruebas que hemos realizo se han hecho el personas como una de ellas es la mama de juan jose la cual se le dio la pagina para que interactuara con ella y sin conocerla ya sabia deque se trataba lo mismo con mi mama que se la mostre virtualmente y le gusto todo lo que teniamos, tambien gracias al navegador hemos puesto la pagina en el celular y se ve muy bien sin ningun fallo.
+---
 
-# Métricas recolectadas
+# Testing Performed
 
+The tests conducted were carried out with real users. One example is Juan José’s mother, who was given access to the website to interact with it; without prior knowledge, she was able to understand its purpose immediately. Similarly, my mother was shown the site remotely and had a positive impression of all its features.
 
-la página web de ecoturismo analizada cumple un papel fundamental en la promoción de un turismo responsable y sostenible, al conectar a los viajeros con experiencias auténticas en contacto con la naturaleza. A través de un diseño accesible, contenido informativo y un enfoque claro en la conservación del medio ambiente y el respeto por las comunidades locales, esta plataforma no solo fomenta el turismo ecológico, sino que también contribuye a la concientización sobre la importancia de preservar los recursos naturales. En un mundo cada vez más afectado por el cambio climático y la pérdida de biodiversidad, iniciativas como esta representan una herramienta valiosa para educar y movilizar a los turistas hacia prácticas más conscientes y sostenibles.
+Additionally, using browser tools, the website was tested on mobile devices, where it displayed correctly without any issues.
 
-***mejoras propuestas***
-las mejoras propuestas  para la pagina es de añadirle mas lugares que slagan aflote en risaralda y estar pendiente a que nuevo emprendimento sale.
-tambien darle varias mejoras como lo son animaciones para que la pagina se vea mas llamativa.
+---
+
+# Collected Metrics
+
+The analyzed ecotourism website plays a fundamental role in promoting responsible and sustainable tourism by connecting travelers with authentic nature-based experiences. Through an accessible design, informative content, and a clear focus on environmental conservation and respect for local communities, this platform not only encourages ecological tourism but also raises awareness about the importance of preserving natural resources.
+
+In a world increasingly affected by climate change and biodiversity loss, initiatives like this represent a valuable tool to educate and motivate tourists toward more conscious and sustainable practices.
+
+---
+
+## Proposed Improvements
+
+* Add more ecotourism destinations within Risaralda to expand available options
+* Continuously monitor and include new emerging local initiatives
+* Enhance the user interface with animations to make the website more visually appealing
+
+---
