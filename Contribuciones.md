@@ -1,25 +1,24 @@
-# Ramas y flujos de trabajo
+# Branching and Workflow
 
-- Actualizar rama principal
-- Crear nueva rama desde main o develop
-- Desarrollar la funcionalidad
-- Hacer commits siguiendo el formato establecido
-- Subir cambios al repositorio
-- Crear Pull Request
-- Revisar código
-- Hacer merge a develop o main
-- Reportar errores
+* Update main branch
+* Create a new branch from main or develop
+* Develop the feature
+* Make commits following the established format
+* Push changes to the repository
+* Create a Pull Request
+* Review code
+* Merge into develop or main
+* Report issues
 
+---
 
-# Guía para contribuir
+# Contribution Guide
 
-- Tener Git instalado
+* Have Git installed
+* Have Node.js and Composer installed
+* Have the project cloned
+* Configure environment variables
 
-- Tener Node.js y Composer instalados
+---
 
-- Tener el proyecto clonado
-
-- Configurar variables de entorno
-
-
-# Formato de commits
+# Commit Format
