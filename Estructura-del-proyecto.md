@@ -1,57 +1,70 @@
-## Estructura del Proyecto
+## Project Structure
 
 ```
 Laravel_Ecoturismo/
 ├── resources/
 │   ├── js/
-│   │   ├── app.js              # Punto de entrada principal
-│   │   ├── App.jsx             # Componente raíz antiguo (puede eliminarse)
+│   │   ├── app.js              # Main entry point
+│   │   ├── App.jsx             # Legacy root component (can be removed)
 │   │   └── react/
-│   │       ├── App.jsx         # Componente principal de React
-│   │       ├── main.jsx        # Configuración de rutas (ya no se usa)
-│   │       ├── index.css       # Estilos globales
-│   │       ├── components/     # Componentes reutilizables
-│   │       ├── login/          # Página de login
-│   │       ├── perfil/         # Página de perfil
-│   │       ├── settings/       # Página de configuración
-│   │       ├── places/         # Página de lugares
-│   │       ├── comments/       # Página de comentarios
-│   │       └── contact/        # Página de contacto
+│   │       ├── App.jsx         # Main React component
+│   │       ├── main.jsx        # Routing setup (no longer used)
+│   │       ├── index.css       # Global styles
+│   │       ├── components/     # Reusable components
+│   │       ├── login/          # Login page
+│   │       ├── profile/        # Profile page
+│   │       ├── settings/       # Settings page
+│   │       ├── places/         # Places page
+│   │       ├── comments/       # Comments page
+│   │       └── contact/        # Contact page
 │   └── views/
-│       └── app.blade.php       # Vista maestra que monta React
+│       └── app.blade.php       # Master view that mounts React
 ├── routes/
-│   ├── web.php                 # Rutas web (API + React fallback)
-│   └── api.php                 # Rutas API
-└── vite.config.js              # Configuración de Vite con React
+│   ├── web.php                 # Web routes (API + React fallback)
+│   └── api.php                 # API routes
+└── vite.config.js              # Vite configuration with React
 ```
 
 ---
 
-## Cómo Funciona
+## How It Works
 
-### 1. **Vista Maestra** (`resources/views/app.blade.php`)
-Esta es la ÚNICA vista Blade que se sirve. Contiene:
-- El `<div id="root"></div>` donde React se monta
-- El CSRF token para las peticiones
-- Datos del usuario autenticado inyectados como JavaScript
+### 1. **Master View** (`resources/views/app.blade.php`)
 
-### 2. **Punto de Entrada** (`resources/js/app.js`)
-- Importa React y React Router
-- Define todas las rutas de la aplicación
-- Monta la aplicación React en el div `#root`
+This is the ONLY Blade view served. It contains:
 
-### 3. **Componentes React** (`resources/js/react/`)
-Todos los componentes JSX están organizados por funcionalidad:
-- `App.jsx` - Página principal
-- `login/page.jsx` - Login/Registro
-- `perfil/page.jsx` - Perfil de usuario
-- `settings/Page.jsx` - Configuración
-- etc.
+* The `<div id="root"></div>` where React is mounted
+* The CSRF token for requests
+* Authenticated user data injected as JavaScript
 
-### 4. **Rutas** (`routes/web.php`)
-Las rutas están organizadas así:
-1. **Rutas de autenticación** (POST) - `/login`, `/registro`, `/logout`
-2. **Rutas API** (GET, POST, PUT, DELETE) - `/reservas`, `/favoritos`, `/perfil`, etc.
-3. **Fallback a React** (GET) - Todas las demás rutas sirven `app.blade.php`
+---
+
+### 2. **Entry Point** (`resources/js/app.js`)
+
+* Imports React and React Router
+* Defines all application routes
+* Mounts the React application into the `#root` div
+
+---
+
+### 3. **React Components** (`resources/js/react/`)
+
+All JSX components are organized by functionality:
+
+* `App.jsx` - Main page
+* `login/page.jsx` - Login/Register
+* `profile/page.jsx` - User profile
+* `settings/Page.jsx` - Settings
+* etc.
+
+---
+
+### 4. **Routes** (`routes/web.php`)
+
+Routes are organized as follows:
+
+1. **Authentication routes** (POST) - `/login`, `/register`, `/logout`
+2. **API routes** (GET, POST, PUT, DELETE) - `/reservations`, `/favorites`, `/profile`, etc.
+3. **React fallback** (GET) - All other routes serve `app.blade.php`
 
 ---
