@@ -25,22 +25,23 @@
 
 ![Diagrama de navegacion drawio](https://github.com/user-attachments/assets/bb02ebe8-6365-4b01-923f-20e0254ca7c9)
 
-# Estilo arquitectónico 
-Se utiliza una arquitectura de tipo API REST, donde:
+# Architectural Style
 
-- Frontend: Desarrollado en React.js
-- Backend: Desarrollado en Laravel
-- Base de datos: MySQL
+A REST API architecture is used, where:
 
-# Componetes principales
+* Frontend: Developed in React.js
+* Backend: Developed in Laravel
+* Database: MySQL
 
-- Barra de navegacion.
-- Perfil.
-- Pie de pagina.
-- Menu de accesibilidad.
-- Formularios.
+# Main Components
 
-# Tecnologias y herramientas usadas
+* Navigation bar
+* Profile
+* Footer
+* Accessibility menu
+* Forms
+
+# Technologies and Tools Used
 
 - MYSQL.
 - GitHub.
