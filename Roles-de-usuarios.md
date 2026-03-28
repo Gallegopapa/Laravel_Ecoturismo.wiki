@@ -1,28 +1,34 @@
-## Roles del sistema
+## System Roles
 
-El sistema de ecoturismo cuenta con los siguientes roles:
+The ecotourism system includes the following roles:
 
-### Administrador
+### Administrator
 
-* Gestiona los destinos ecoturísticos (crear, editar, eliminar)
-* Administra reservas realizadas por los usuarios
-* Gestiona usuarios registrados
-* Supervisa la información del sistema
-* Accede al panel administrativo
+* Manages ecotourism destinations (create, update, delete)
+* Manages user reservations
+* Manages registered users
+* Oversees system information
+* Accesses the admin panel
 
-### Usuario registrado
+---
 
-* Puede registrarse e iniciar sesión
-* Explorar destinos ecoturísticos disponibles
-* Realizar reservas de actividades o paquetes
-* Consultar su historial de reservas
-* Gestionar su perfil personal
-* Puede ver el mapa interactivo
+### Registered User
 
-### Visitante
+* Can register and log in
+* Browse available ecotourism destinations
+* Make reservations for activities or packages
+* View reservation history
+* Manage personal profile
+* Can access the interactive map
 
-* Puede navegar por el sitio web sin registrarse
-* Visualizar información general de destinos
-* No puede realizar reservas
-* Puede registrarse para acceder a más funcionalidades
-* Puede ver el mapa interactivo
+---
+
+### Visitor
+
+* Can browse the website without registering
+* View general information about destinations
+* Cannot make reservations
+* Can register to access more features
+* Can access the interactive map
+
+---
