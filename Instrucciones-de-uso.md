@@ -1,44 +1,60 @@
-# Instrucciones para Usar React + Laravel
+# Usage Instructions
 
+# Instructions for Using React + Laravel
 
-## Archivos Creados/Modificados
+---
 
-### Nuevos archivos:
-1. **`resources/js/react/services/api.js`** - Servicio de API con axios configurado
-2. **`resources/js/react/context/AuthContext.jsx`** - Contexto de autenticación
-3. **`resources/js/react/components/ProtectedRoute.jsx`** - Componente para rutas protegidas
-4. **`resources/js/react/examples/PlacesExample.jsx`** - Ejemplo de uso
+## Created/Modified Files
 
-### Archivos modificados:
-1. **`resources/js/app.js`** - Agregado AuthProvider
-2. **`resources/js/react/login/page.jsx`** - Actualizado para usar la API
-3. **`resources/js/react/App.jsx`** - Actualizado para usar AuthContext
-4. **`resources/js/react/components/Header2/Header2.jsx`** - Agregado logout
-5. **`config/sanctum.php`** - Configurado CORS para React
+### New files:
 
-## Cómo Funciona Ahora
+1. **`resources/js/react/services/api.js`** – API service with Axios configured
+2. **`resources/js/react/context/AuthContext.jsx`** – Authentication context
+3. **`resources/js/react/components/ProtectedRoute.jsx`** – Component for protected routes
+4. **`resources/js/react/examples/PlacesExample.jsx`** – Usage example
 
-### 1. Login/Registro
-- El usuario ingresa sus credenciales
-- Se hace petición a `/api/login` o `/api/register`
-- Se guarda el token en `localStorage`
-- El token se agrega automáticamente a todas las peticiones
+### Modified files:
 
-### 2. Autenticación Automática
-- Al cargar la página, se verifica si hay un token
-- Si el token es válido, el usuario queda autenticado
-- Si el token expira, se limpia y redirige al login
+1. **`resources/js/app.js`** – Added AuthProvider
+2. **`resources/js/react/login/page.jsx`** – Updated to use the API
+3. **`resources/js/react/App.jsx`** – Updated to use AuthContext
+4. **`resources/js/react/components/Header2/Header2.jsx`** – Added logout functionality
+5. **`config/sanctum.php`** – CORS configured for React
 
-### 3. Rutas Protegidas
-- Las rutas protegidas verifican si el usuario está autenticado
-- Si no está autenticado, redirige al login
-- Puedes requerir permisos de admin con `requireAdmin={true}`
+---
 
-## Cómo Usar en Tus Componentes
+## How It Works Now
 
-### Ejemplo básico:
+### 1. Login/Register
 
-```jsx
+* The user enters their credentials
+* A request is sent to `/api/login` or `/api/register`
+* The token is stored in `localStorage`
+* The token is automatically attached to all requests
+
+---
+
+### 2. Automatic Authentication
+
+* When the page loads, it checks if a token exists
+* If the token is valid, the user remains authenticated
+* If the token expires, it is cleared and the user is redirected to login
+
+---
+
+### 3. Protected Routes
+
+* Protected routes verify if the user is authenticated
+* If not authenticated, the user is redirected to login
+* Admin permissions can be required using `requireAdmin={true}`
+
+---
+
+## How to Use in Your Components
+
+### Basic example:
+
+```jsx id="9y4cqx"
 import { useAuth } from '../context/AuthContext';
 import { placesService } from '../services/api';
 
@@ -57,66 +73,81 @@ function MyComponent() {
   return (
     <div>
       {isAuthenticated ? (
-        <p>Hola, {user.name}!</p>
+        <p>Hello, {user.name}!</p>
       ) : (
-        <p>No estás autenticado</p>
+        <p>You are not authenticated</p>
       )}
     </div>
   );
 }
 ```
 
-## Servicios Disponibles
+---
 
-Todos están en `resources/js/react/services/api.js`:
+## Available Services
 
-- **authService**: login, register, logout, verifyToken, getCurrentUser
-- **placesService**: getAll, getById, create, update, delete
-- **reservationsService**: getMyReservations, create, update, delete
-- **reviewsService**: getByPlace, create, delete
-- **favoritesService**: getAll, add, remove
-- **categoriesService**: getAll, getById
-- **profileService**: get, update, changePassword
-- **messagesService**: send
+All services are located in `resources/js/react/services/api.js`:
 
-## Para Probar
+* **authService**: login, register, logout, verifyToken, getCurrentUser
+* **placesService**: getAll, getById, create, update, delete
+* **reservationsService**: getMyReservations, create, update, delete
+* **reviewsService**: getByPlace, create, delete
+* **favoritesService**: getAll, add, remove
+* **categoriesService**: getAll, getById
+* **profileService**: get, update, changePassword
+* **messagesService**: send
 
-1. **Inicia Laravel:**
-   ```bash
-   php artisan serve
-   ```
+---
 
-2. **Inicia Vite (en otra terminal):**
-   ```bash
-   npm run dev
-   ```
+## Testing the Application
 
-3. **Abre el navegador:**
-   - Ve a `http://localhost:8000`
-   - Haz clic en "Login"
-   - Prueba registrarte o iniciar sesión
+1. **Start Laravel:**
 
-## Lo que ya funciona:
+```bash id="0njc0t"
+php artisan serve
+```
 
-- Login con API
-- Registro con API
-- Logout
-- Verificación automática de token
-- Rutas protegidas
-- Headers con token automático
-- Manejo de errores 401
-- CORS configurado
+2. **Start Vite (in another terminal):**
 
-## Si algo no funciona:
+```bash id="pq4e3m"
+npm run dev
+```
 
-1. **Verifica la consola del navegador** (F12) para ver errores
-2. **Verifica que el token esté en localStorage:**
-   ```javascript
-   console.log(localStorage.getItem('token'));
-   ```
-3. **Verifica la URL de la API** en `resources/js/react/services/api.js`
-4. **Asegúrate de que Laravel esté corriendo** en el puerto 8000
+3. **Open your browser:**
 
-## Más Información
+* Go to `http://localhost:8000`
+* Click on "Login"
+* Try registering or logging in
 
+---
 
+## What Already Works
+
+* API-based login
+* API-based registration
+* Logout
+* Automatic token verification
+* Protected routes
+* Automatic token headers
+* 401 error handling
+* CORS configuration
+
+---
+
+## If Something Doesn't Work
+
+1. **Check the browser console** (F12) for errors
+2. **Verify the token in localStorage:**
+
+```javascript id="8bchxl"
+console.log(localStorage.getItem('token'));
+```
+
+3. **Check the API URL** in `resources/js/react/services/api.js`
+4. **Ensure Laravel is running** on port 8000
+
+---
+
+## More Information
+
+---
