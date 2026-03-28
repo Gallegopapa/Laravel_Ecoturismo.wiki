@@ -1,16 +1,22 @@
-# Documentación de la API - Risaralda EcoTurismo
+# API Documentation - Risaralda EcoTourism
+
+---
 
 ## Base URL
+
 ```
 http://localhost:8000/api
 ```
 
-## Autenticación
+---
 
-La API utiliza Laravel Sanctum para autenticación mediante tokens Bearer.
+## Authentication
 
-### Headers requeridos para rutas protegidas:
-```
+The API uses **Laravel Sanctum** for token-based authentication via Bearer tokens.
+
+### Required Headers for Protected Routes
+
+```http
 Authorization: Bearer {token}
 Accept: application/json
 Content-Type: application/json
@@ -18,30 +24,33 @@ Content-Type: application/json
 
 ---
 
-## Endpoints Públicos
+## Public Endpoints
 
-### 1. Registro de Usuario
+### 1. User Registration
+
 **POST** `/api/register`
 
-**Body:**
+**Request Body:**
+
 ```json
 {
-  "name": "usuario123",
-  "email": "usuario@example.com",
+  "name": "user123",
+  "email": "user@example.com",
   "password": "password123",
   "password_confirmation": "password123"
 }
 ```
 
-**Respuesta exitosa (201):**
+**Successful Response (201):**
+
 ```json
 {
-  "message": "Usuario registrado exitosamente",
+  "message": "User successfully registered",
   "user": {
     "id": 1,
-    "name": "usuario123",
-    "email": "usuario@example.com",
-    "fecha_registro": "2025-01-01T00:00:00.000000Z",
+    "name": "user123",
+    "email": "user@example.com",
+    "registration_date": "2025-01-01T00:00:00.000000Z",
     "is_admin": false
   },
   "token": "1|xxxxxxxxxxxx",
@@ -50,28 +59,35 @@ Content-Type: application/json
 }
 ```
 
+---
+
 ### 2. Login
+
 **POST** `/api/login`
 
-**Body:**
+**Request Body (username):**
+
 ```json
 {
-  "name": "usuario123",
-  "password": "password123"
-}
-```
-O con email:
-```json
-{
-  "email": "usuario@example.com",
+  "name": "user123",
   "password": "password123"
 }
 ```
 
-**Respuesta exitosa (200):**
+**OR (email):**
+
 ```json
 {
-  "message": "Inicio de sesión exitoso",
+  "email": "user@example.com",
+  "password": "password123"
+}
+```
+
+**Successful Response (200):**
+
+```json
+{
+  "message": "Login successful",
   "user": { ... },
   "token": "1|xxxxxxxxxxxx",
   "token_type": "Bearer",
@@ -79,19 +95,24 @@ O con email:
 }
 ```
 
-### 3. Obtener Todos los Lugares
+---
+
+### 3. Get All Places
+
 **GET** `/api/places`
 
 **Query Parameters:**
-- `category_id` (opcional): Filtrar por categoría
-- `search` (opcional): Buscar por nombre o descripción
 
-**Respuesta:**
+* `category_id` (optional): Filter by category
+* `search` (optional): Search by name or description
+
+**Response:**
+
 ```json
 [
   {
     "id": 1,
-    "name": "Parque Natural",
+    "name": "Natural Park",
     "description": "...",
     "location": "...",
     "image": "...",
@@ -102,10 +123,14 @@ O con email:
 ]
 ```
 
-### 4. Obtener un Lugar Específico
+---
+
+### 4. Get Single Place
+
 **GET** `/api/places/{id}`
 
-**Respuesta:**
+**Response:**
+
 ```json
 {
   "place": { ... },
@@ -114,204 +139,246 @@ O con email:
 }
 ```
 
-### 5. Obtener Todas las Categorías
+---
+
+### 5. Get All Categories
+
 **GET** `/api/categories`
 
-### 6. Obtener una Categoría
+### 6. Get Category by ID
+
 **GET** `/api/categories/{id}`
 
-### 7. Obtener Reseñas de un Lugar
+### 7. Get Reviews for a Place
+
 **GET** `/api/places/{placeId}/reviews`
 
-### 8. Enviar Mensaje de Contacto
+---
+
+### 8. Send Message
+
 **POST** `/api/messages`
 
-**Body:**
+**Request Body:**
+
 ```json
 {
-  "name": "Juan Pérez",
-  "email": "juan@example.com",
-  "subject": "Consulta",
-  "message": "Mensaje de contacto"
+  "name": "John Doe",
+  "email": "john@example.com",
+  "subject": "Inquiry",
+  "message": "Contact message"
 }
 ```
 
-### 9. Enviar Formulario de Contacto
+---
+
+### 9. Submit Contact Form
+
 **POST** `/api/contacts`
 
-**Body:**
+**Request Body:**
+
 ```json
 {
-  "name": "Juan Pérez",
-  "email": "juan@example.com",
+  "name": "John Doe",
+  "email": "john@example.com",
   "phone": "3001234567",
-  "message": "Mensaje de contacto completo"
+  "message": "Full contact message"
 }
 ```
 
-**Respuesta exitosa (201):**
+**Successful Response (201):**
+
 ```json
 {
-  "message": "Mensaje enviado correctamente. Nos pondremos en contacto contigo pronto.",
+  "message": "Message sent successfully. We will contact you shortly.",
   "data": {
     "id": 1,
-    "name": "Juan Pérez",
-    "email": "juan@example.com",
+    "name": "John Doe",
+    "email": "john@example.com",
     "phone": "3001234567",
     "created_at": "2025-12-16T04:17:11.000000Z"
   }
 }
 ```
 
-**Nota**: Si el usuario está autenticado, se guardará su `user_id` automáticamente.
+**Note:** If the user is authenticated, their `user_id` will be stored automatically.
 
 ---
 
-## Endpoints Protegidos (requieren token)
+## Protected Endpoints (Token Required)
 
-### Autenticación
+### Authentication
 
-#### Verificar Token
+#### Verify Token
+
 **GET** `/api/verify-token`
 
-#### Obtener Usuario Actual
+#### Get Current User
+
 **GET** `/api/user`
 
-#### Cerrar Sesión
+#### Logout
+
 **POST** `/api/logout`
 
-#### Cerrar Todas las Sesiones
+#### Logout All Sessions
+
 **POST** `/api/logout-all`
 
-### Perfil de Usuario
+---
 
-#### Obtener Perfil
+### User Profile
+
+#### Get Profile
+
 **GET** `/api/profile`
 
-#### Actualizar Perfil
+#### Update Profile
+
 **PUT** `/api/profile`
 
-**Body:**
 ```json
 {
-  "name": "nuevo_nombre",
-  "email": "nuevo@email.com"
+  "name": "new_name",
+  "email": "new@email.com"
 }
 ```
 
-#### Cambiar Contraseña
+#### Change Password
+
 **PUT** `/api/profile/password`
 
-**Body:**
 ```json
 {
-  "current_password": "password_actual",
-  "new_password": "nueva_password",
-  "new_password_confirmation": "nueva_password"
+  "current_password": "current_password",
+  "new_password": "new_password",
+  "new_password_confirmation": "new_password"
 }
 ```
 
-### Reservas
+---
 
-#### Obtener Mis Reservas
+### Reservations
+
+#### Get My Reservations
+
 **GET** `/api/reservations/my`
 
-#### Obtener Todas las Reservas (Admin)
+#### Get All Reservations (Admin)
+
 **GET** `/api/reservations`
 
-#### Crear Reserva
+#### Create Reservation
+
 **POST** `/api/reservations`
 
-**Body:**
 ```json
 {
   "place_id": 1,
-  "fecha_visita": "2025-12-25",
-  "hora_visita": "14:00",
-  "personas": 2,
-  "telefono_contacto": "3001234567",
-  "comentarios": "Comentarios adicionales",
-  "precio_total": 50000
+  "visit_date": "2025-12-25",
+  "visit_time": "14:00",
+  "people": 2,
+  "contact_phone": "3001234567",
+  "comments": "Additional comments",
+  "total_price": 50000
 }
 ```
 
-#### Obtener una Reserva
+#### Get Reservation
+
 **GET** `/api/reservations/{id}`
 
-#### Actualizar Reserva
+#### Update Reservation
+
 **PUT** `/api/reservations/{id}`
 
-#### Eliminar Reserva
+#### Delete Reservation
+
 **DELETE** `/api/reservations/{id}`
 
-### Reseñas
+---
 
-#### Crear Reseña
+### Reviews
+
+#### Create Review
+
 **POST** `/api/reviews`
 
-**Body:**
 ```json
 {
   "place_id": 1,
   "rating": 5,
-  "comment": "Excelente lugar"
+  "comment": "Excellent place"
 }
 ```
 
-#### Eliminar Reseña
+#### Delete Review
+
 **DELETE** `/api/reviews/{id}`
 
-### Favoritos
+---
 
-#### Obtener Mis Favoritos
+### Favorites
+
+#### Get Favorites
+
 **GET** `/api/favorites`
 
-#### Agregar a Favoritos
+#### Add to Favorites
+
 **POST** `/api/favorites`
 
-**Body:**
 ```json
 {
   "place_id": 1
 }
 ```
 
-#### Eliminar de Favoritos
+#### Remove from Favorites
+
 **DELETE** `/api/favorites/{placeId}`
 
-### Contactos (Admin)
+---
 
-#### Obtener Todos los Contactos
-**GET** `/api/contacts` (Requiere admin)
+### Contacts (Admin)
 
-**Respuesta:**
+#### Get All Contacts
+
+**GET** `/api/contacts`
+
+#### Get Contact by ID
+
+**GET** `/api/contacts/{id}`
+
+**Response Example:**
+
 ```json
 [
   {
     "id": 1,
-    "name": "Juan Pérez",
-    "email": "juan@example.com",
+    "name": "John Doe",
+    "email": "john@example.com",
     "phone": "3001234567",
-    "message": "Mensaje completo...",
+    "message": "Full message...",
     "user_id": null,
     "created_at": "2025-12-16T04:17:11.000000Z",
-    "usuario": null
+    "user": null
   }
 ]
 ```
 
-#### Obtener un Contacto Específico
-**GET** `/api/contacts/{id}` (Requiere admin)
+---
 
-### Lugares (Admin)
+### Places (Admin)
 
-#### Crear Lugar
-**POST** `/api/places` (Requiere admin)
+#### Create Place
 
-**Body:**
+**POST** `/api/places`
+
 ```json
 {
-  "name": "Nuevo Lugar",
+  "name": "New Place",
   "description": "...",
   "location": "...",
   "image": "...",
@@ -319,82 +386,91 @@ O con email:
 }
 ```
 
-#### Actualizar Lugar
-**PUT** `/api/places/{id}` (Requiere admin)
+#### Update Place
 
-#### Eliminar Lugar
-**DELETE** `/api/places/{id}` (Requiere admin)
+**PUT** `/api/places/{id}`
 
-### Categorías (Admin)
+#### Delete Place
 
-#### Crear Categoría
-**POST** `/api/categories` (Requiere admin)
+**DELETE** `/api/places/{id}`
 
-**Body:**
+---
+
+### Categories (Admin)
+
+#### Create Category
+
+**POST** `/api/categories`
+
 ```json
 {
-  "name": "Aventura",
+  "name": "Adventure",
   "description": "...",
   "icon": "🏔️"
 }
 ```
 
-#### Actualizar Categoría
-**PUT** `/api/categories/{id}` (Requiere admin)
+#### Update Category
 
-#### Eliminar Categoría
-**DELETE** `/api/categories/{id}` (Requiere admin)
+**PUT** `/api/categories/{id}`
 
-### Pagos (Boceto)
+#### Delete Category
 
-#### Obtener Mis Pagos
+**DELETE** `/api/categories/{id}`
+
+---
+
+### Payments (Draft)
+
+#### Get Payments
+
 **GET** `/api/payments`
 
-#### Crear Pago
+#### Create Payment
+
 **POST** `/api/payments`
 
-**Body:**
 ```json
 {
   "reservation_id": 1,
   "amount": 50000,
-  "payment_method": "transferencia"
+  "payment_method": "transfer"
 }
 ```
 
 ---
 
-## Códigos de Estado HTTP
+## HTTP Status Codes
 
-- `200` - Éxito
-- `201` - Creado exitosamente
-- `401` - No autenticado
-- `403` - No autorizado (requiere permisos)
-- `404` - No encontrado
-- `422` - Error de validación
-- `500` - Error del servidor
+* `200` → Success
+* `201` → Created
+* `401` → Unauthorized
+* `403` → Forbidden
+* `404` → Not Found
+* `422` → Validation Error
+* `500` → Server Error
 
 ---
 
-## Errores de Validación
-
-Cuando hay errores de validación, la respuesta será:
+## Validation Errors
 
 ```json
 {
-  "message": "Los datos proporcionados no son válidos.",
+  "message": "The provided data is invalid.",
   "errors": {
-    "campo": ["Mensaje de error"]
+    "field": ["Error message"]
   }
 }
 ```
 
 ---
 
-## Notas Importantes
+## Important Notes
 
-1. Todos los tokens expiran después de 30 días
-2. Las rutas de admin requieren que el usuario tenga `is_admin: true`
-3. Las fechas deben estar en formato ISO 8601 (YYYY-MM-DD)
-4. Las horas deben estar en formato 24 horas (HH:mm)
-5. El sistema de pagos es un BOCETO y no está completamente funcional
+1. Tokens expire after **30 days**
+2. Admin routes require `is_admin: true`
+3. Dates must use **ISO 8601 format** (`YYYY-MM-DD`)
+4. Time must use **24-hour format** (`HH:mm`)
+5. Payment system is a **draft** and not fully implemented
+
+---
