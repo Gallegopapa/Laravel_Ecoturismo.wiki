@@ -1,59 +1,76 @@
-# Requerimientos previos
+# Prerequisites
 
-- Git
-- MySQL
-- React vite
-- PHP
-- Laravel
+* Git
+* MySQL
+* React (Vite)
+* PHP
+* Laravel
 
-# Clonación del repositorio
-se copia el link del repositorio creado en git el cual es: https://github.com/Juanjo200701/Laravel_Ecoturismo.git
-## Para iniciar el proyecto:
+---
 
-### Primera vez (Instalación)
+# Repository Cloning
 
-```bash
-# Instalar dependencias
+Copy the repository URL created in Git:
+https://github.com/Juanjo200701/Laravel_Ecoturismo.git
+
+---
+
+## Getting Started
+
+### First Time (Installation)
+
+```bash id="m3a7vl"
+# Install dependencies
 composer install
 npm install
 
-# Configurar entorno
+# Environment setup
 copy .env.example .env
 php artisan key:generate
 php artisan migrate
 ```
 
-### Iniciar servidores
+---
 
-**Opción más fácil (un solo comando):**
-```bash
+### Start Servers
+
+**Easiest option (single command):**
+
+```bash id="8s3xk2"
 npm run serve
 ```
 
-**O manualmente (dos terminales):**
+**Or manually (two terminals):**
 
-Terminal 1:
-```bash
+**Terminal 1:**
+
+```bash id="6qxbn2"
 php artisan serve
 ```
 
-Terminal 2:
-```bash
+**Terminal 2:**
+
+```bash id="v9d8kp"
 npm run dev
 ```
 
-### Abrir navegador
+---
 
-Ir a: **http://localhost:8000**
+### Open Browser
+
+Go to:
+
+```id="6j3rta"
+http://localhost:8000
+```
 
 ---
 
-## ¿Qué cambió?
+## What Changed?
 
-- Ahora el frontend es 100% React
-- Las validaciones están en los controllers (backend)
-- Ya no necesitas las vistas `.blade.php` (excepto `app.blade.php`)
-- Es una Single Page Application (SPA)
+* The frontend is now 100% React
+* Validations are handled in the controllers (backend)
+* `.blade.php` views are no longer needed (except `app.blade.php`)
+* It is now a Single Page Application (SPA)
 
 ---
-
