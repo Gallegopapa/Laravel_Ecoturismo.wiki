@@ -293,7 +293,7 @@ Authorization: Bearer {token}
 
 ---
 
-## 🗺 Interactive Map
+## Interactive Map
 
 * Displays all places with coordinates
 * Click markers for details
@@ -331,7 +331,7 @@ Then open a Pull Request.
 
 ---
 
-## 📄 License
+## License
 
 MIT License
 
@@ -339,7 +339,7 @@ MIT License
 
 ## Contact
 
-📩 [[proyectoecoturismo2@gmail.com](mailto:proyectoecoturismo2@gmail.com)](mailto:proyectoecoturismo2@gmail.com)
+proyectoecoturismo2@gmail.com
 
 ---
 
