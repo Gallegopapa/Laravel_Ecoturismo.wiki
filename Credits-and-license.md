@@ -1,4 +1,4 @@
-# Equipo de desarrollo 
+# Development team
 
 
 
@@ -6,8 +6,8 @@
 |---------------------------------|--------------------------------|--------------------|-------------------------|
 |   Rodrigo Serrano               |  rodrigoserranov40@gmail.com   |    313 530 1101    | Frontend Developer      |
 |   Jacob Valenzuela Giraldo      |    goldarmony8776@gmail.com    |    311 403 9413    | Frontend Developer      |
-|   Juan José López Pineda        |     juanjolopin@gmail.com      |    313 415 2020    | Frontend Developer      |
-|    Simón Gallego                |     simon.23051997@gmail.com   |    321 708 5550    | Frontend Developer      |
+|   Juan José López Pineda        |     juanjolopin@gmail.com      |    313 415 2020    | Backend Developer      |
+|    Simón Gallego                |     simon.23051997@gmail.com   |    321 708 5550    | Backend Developer      |
 
 # Project Licensing
 
