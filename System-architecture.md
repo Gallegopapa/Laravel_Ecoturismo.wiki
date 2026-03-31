@@ -3,6 +3,8 @@
 ***Functional diagram***
 
 ![Diagrama de funcionalidad drawio](https://github.com/user-attachments/assets/370c572c-731e-47b4-ada1-a06fc162f129)
+<img width="651" height="461" alt="Diagrama Funcional drawio" src="https://github.com/user-attachments/assets/b0f3377c-88b3-4ab9-858b-d077d72cbad0" />
+
 
 
 
@@ -19,11 +21,15 @@
 ***Class diagram***
 
 ![Diagrama de clases drawio](https://github.com/user-attachments/assets/559f47e4-9c38-4320-897d-02dd58ce43d3)
+<img width="803" height="341" alt="diagrama de clases drawio" src="https://github.com/user-attachments/assets/f10b6b86-78e7-4f56-a5c5-ec347dce61ce" />
+
 
 
 ***Navigation diagram***
 
 ![Diagrama de navegacion drawio](https://github.com/user-attachments/assets/bb02ebe8-6365-4b01-923f-20e0254ca7c9)
+<img width="1001" height="601" alt="diagrama de navegacion drawio" src="https://github.com/user-attachments/assets/a06998d3-84c1-450a-a4b3-a6b68ccf4c09" />
+
 
 # Architectural Style
 
