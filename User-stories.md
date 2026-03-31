@@ -264,28 +264,9 @@
 
 ---
 
-# HU015 Visit Statistics
+# HU015 Administration Panel (CRUD)
 
-| HU015 | Visit Statistics | Owner |
-|-------|------------------------------------------------------|-------------|
-| Element | Description | |
-| User | As an administrator I want to be able to view statistics about the most visited sites and comments to make promotion decisions. |
-| Acceptance Criteria | - Metrics visualization<br>- Charts of most visited sites<br> |
-| Prototype | Dashboard with charts and statistical data. |
-| Technical Notes | Aggregated database queries and charting library. |
-| Criteria | Review | |
-| Independent | Depends on the administration module. |
-| Negotiable | More metrics can be added. |
-| Valuable | Supports strategic decision-making. |
-| Estimable | Estimable in hours/sprints. |
-| Small | Can be divided into phases. |
-| Testable | Verifiable by generating correct reports. |
-
----
-
-# HU016 Administration Panel (CRUD)
-
-| HU016 | Administration Panel (CRUD) | Owner |
+| HU015 | Administration Panel (CRUD) | Owner |
 |-------|------------------------------------------------------|-------------|
 | Element | Description | |
 | User | As an administrator I want to be able to manage ecotourism sites from an administrative panel to create, edit, delete and display locations efficiently. |
@@ -302,9 +283,9 @@
 
 ---
 
-# HU017 Visit and Reservation Scheduling
+# HU016 Visit and Reservation Scheduling
 
-| HU017 | Visit and Reservation Scheduling | Owner |
+| HU016 | Visit and Reservation Scheduling | Owner |
 |-------|------------------------------------------------------|-------------|
 | Element | Description | |
 | User | As a user I want to be able to schedule a visit or lodging at available ecotourism sites to better plan my trip. |
