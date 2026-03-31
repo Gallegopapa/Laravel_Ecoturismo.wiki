@@ -28,7 +28,8 @@
 ***Navigation diagram***
 
 ![Diagrama de navegacion drawio](https://github.com/user-attachments/assets/bb02ebe8-6365-4b01-923f-20e0254ca7c9)
-<img width="1001" height="601" alt="diagrama de navegacion drawio" src="https://github.com/user-attachments/assets/a06998d3-84c1-450a-a4b3-a6b68ccf4c09" />
+<img width="1002" height="602" alt="diagrama de navegacion drawio" src="https://github.com/user-attachments/assets/c56cf563-b166-4ee5-8cc3-4a92f9914ca5" />
+
 
 
 # Architectural Style
