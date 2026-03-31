@@ -1,4 +1,4 @@
-# diagramas generales
+# General diagrams
 
 ***Functional diagram***
 
