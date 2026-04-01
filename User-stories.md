@@ -1,4 +1,4 @@
-# 🌿 Risaralda Ecoturismo – User Stories
+#  Risaralda Ecoturismo – User Stories
 
 ---
 
